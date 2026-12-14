@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "firekatana",
+  "version": "${version}",
+  "name": "Fire Katana",
+  "description": "Katana lửa: chém lửa, Hơi Thở Của Lửa và khiên lửa.",
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.firekatana.FireKatanaMod"],
+    "client": ["com.firekatana.client.FireKatanaClient"]
+  },
+  "mixins": ["firekatana.mixins.json"],
+  "depends": {"fabricloader": ">=0.20.1", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*"}
+}
